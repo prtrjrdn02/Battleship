@@ -1,0 +1,26 @@
+/* app.css
+   Global styles for the whole page.
+   Component-specific styles live inside each .svelte file. */
+
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+  background: #f4f6f8;
+  color: #1a1a1a;
+}
+
+h1 {
+  margin: 10px 0 20px;
+}
+
+h2 {
+  font-size: 20px;
+  margin: 0 0 8px;
+}
+
+button {
+  font-size: 16px;
+  cursor: pointer;
+}
